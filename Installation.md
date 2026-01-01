@@ -1,4 +1,4 @@
-Installation is easy:
+Installing the package is easy and can be done using multiple ways.
 
 # Using pip:
 ```bash
